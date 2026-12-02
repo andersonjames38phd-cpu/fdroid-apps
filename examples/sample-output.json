@@ -1,0 +1,102 @@
+[
+  {
+    "packageName": "org.billthefarmer.notes",
+    "name": "Notes",
+    "summary": "Notebook with markdown formatting",
+    "categories": [
+      "Writing"
+    ],
+    "license": "GPL-3.0-only",
+    "latestVersion": "1.42",
+    "versionCode": 142,
+    "versionCount": 3,
+    "lastUpdated": "2026-11-09",
+    "added": "2020-02-22",
+    "minAndroidSdk": 23,
+    "targetAndroidSdk": 28,
+    "apkSizeMb": 0.2,
+    "nativeCode": [],
+    "permissionCount": 5,
+    "antiFeatures": [],
+    "whatsNew": "Downgrade target sdk version",
+    "sourceCode": "https://github.com/billthefarmer/notes",
+    "website": "https://billthefarmer.github.io/notes",
+    "issueTracker": "https://github.com/billthefarmer/notes/issues",
+    "changelog": "https://github.com/billthefarmer/notes/releases",
+    "translation": null,
+    "donate": null,
+    "iconUrl": "https://f-droid.org/repo/org.billthefarmer.notes/en/icon_wml33Ew3MOTdbgeyDQ0luvlm_GjvC5sV1S8iTHCWBAw=.png",
+    "apkUrl": "https://f-droid.org/repo/org.billthefarmer.notes_142.apk",
+    "url": "https://f-droid.org/packages/org.billthefarmer.notes/",
+    "source": "search notes"
+  },
+  {
+    "packageName": "app.notesr",
+    "name": "NoteSR - Encrypted Notes",
+    "summary": "Secure offline notes with AES-256 encryption and encrypted file attachments.",
+    "categories": [
+      "Note"
+    ],
+    "license": "MIT",
+    "latestVersion": "5.7.0",
+    "versionCode": 65,
+    "versionCount": 3,
+    "lastUpdated": "2026-11-30",
+    "added": "2026-03-15",
+    "minAndroidSdk": 29,
+    "targetAndroidSdk": 36,
+    "apkSizeMb": 35.9,
+    "nativeCode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "permissionCount": 4,
+    "antiFeatures": [],
+    "whatsNew": "Improvements: • Improved access code and key recovery flows. • Removed an unnecessary storage permission. Bug Fixes: • Fixed an issue where the file list could remain outdated after deleting the last ...",
+    "sourceCode": "https://github.com/zHd4/NoteSR",
+    "website": null,
+    "issueTracker": "https://github.com/zHd4/NoteSR/issues",
+    "changelog": null,
+    "translation": null,
+    "donate": null,
+    "iconUrl": "https://f-droid.org/repo/app.notesr/en-US/icon_BJHtemZiJvpgz4SnR9SHum0it0CtvOQHcJR7U_JfVXM=.png",
+    "apkUrl": "https://f-droid.org/repo/app.notesr_65.apk",
+    "url": "https://f-droid.org/packages/app.notesr/",
+    "source": "search notes"
+  },
+  {
+    "packageName": "com.filestech.notes_tech",
+    "name": "Notes Tech",
+    "summary": "Encrypted Markdown notes, 100% local. No Internet permission.",
+    "categories": [
+      "Note"
+    ],
+    "license": "Apache-2.0",
+    "latestVersion": "3.5.0",
+    "versionCode": 5083,
+    "versionCount": 9,
+    "lastUpdated": "2026-11-30",
+    "added": "2026-09-15",
+    "minAndroidSdk": 24,
+    "targetAndroidSdk": 36,
+    "apkSizeMb": 7.4,
+    "nativeCode": [
+      "x86_64"
+    ],
+    "permissionCount": 4,
+    "antiFeatures": [],
+    "whatsNew": "New: checklists. Tap a box while reading a note to tick it. While writing, ⋮ › Checklist turns lines into boxes, and Enter continues a list (Enter on an empty item ends it). Settings › Home screen: op...",
+    "sourceCode": "https://github.com/gitubpatrice/notes_tech",
+    "website": "https://www.files-tech.com/notes-tech.php",
+    "issueTracker": "https://github.com/gitubpatrice/notes_tech/issues",
+    "changelog": "https://github.com/gitubpatrice/notes_tech/releases",
+    "translation": null,
+    "donate": "https://www.files-tech.com/en/soutenir.php",
+    "iconUrl": "https://f-droid.org/repo/com.filestech.notes_tech/en-US/icon_XQ_Cn5JNCwWN6rxazlDL0PbldRTBh8-VAaSNL4uwqoI=.png",
+    "apkUrl": "https://f-droid.org/repo/com.filestech.notes_tech_5083.apk",
+    "url": "https://f-droid.org/packages/com.filestech.notes_tech/",
+    "source": "search notes"
+  }
+]
